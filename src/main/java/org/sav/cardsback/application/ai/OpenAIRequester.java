@@ -51,8 +51,8 @@ public class OpenAIRequester {
 
 
 		String respJson = gemmaService.callModel(
-//				"gemma-4-31b-it",
-				"gemma-4-26b-a4b-it",
+				"gemma-4-31b-it",
+//				"gemma-4-26b-a4b-it",
 				SystemPrompt.SYNONYMS,
 				Map.of("definitions", word.getDescription(), "format", synonymsConverter.getFormat()),
 				word.getEnglish(),
